@@ -1,0 +1,14 @@
+# Meituan data may not be redistributed: never commit raw or derived order-level data
+data/
+work/
+*.csv.gz
+*.pkl
+*.npy
+*.zip
+# keep the aggregate results tables
+!results/*.csv
+figures/*.tiff
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
