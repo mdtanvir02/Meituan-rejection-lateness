@@ -1,0 +1,4 @@
+policy,late_diff_pp,late_min,late_max,late_wins,p95_diff,p95_wins,rejected_orders_diff_pp,km_per_order_diff,n
+PO_REJ,0.193,-0.3,0.58,3,0.275,5,-1.58,0.0043,12
+PO_REJ5,0.618,0.11,1.15,0,1.448,0,-2.66,0.0117,12
+PO_FAST,-0.742,-1.69,-0.11,12,-1.528,12,-0.09,0.0136,12

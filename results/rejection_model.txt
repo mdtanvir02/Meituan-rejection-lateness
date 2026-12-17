@@ -1,0 +1,3 @@
+offers 630234, reject rate 0.133, rider position known 0.864
+predictor AUC on 23-24 Oct offers: 0.863
+extra delay per rejected order (within-cell): 1.76 min

@@ -1,0 +1,16 @@
+test,outcome,effect,se,ci_low,ci_high,n,note
+A0 DML base controls,late,0.074463,0.001981,0.07058,0.078347,546340.0,
+A1 DML + restaurant history + same-restaurant +-30min late rate,late,0.072308,0.001982,0.068423,0.076193,546340.0,
+"A2 as A1, first offer to nearest-known rider only (dcr1<=1km)",late,0.083004,0.00283,0.077456,0.088552,279248.0,
+A0 DML base controls,delay,2.324145,0.040584,2.2446,2.40369,546340.0,
+A1 DML + restaurant history + same-restaurant +-30min late rate,delay,2.248717,0.040214,2.169898,2.327536,546340.0,
+"A2 as A1, first offer to nearest-known rider only (dcr1<=1km)",delay,2.584511,0.056346,2.474073,2.694949,279248.0,
+"B linear, restaurant x day FE, cluster by restaurant",late,0.076313,0.002191,0.072018,0.080608,546340.0,"robustness value RV=0.060; partial R2(D,Y)=0.0038"
+B benchmark: partial R2 of observed control with late,drc,0.0111,,,,,
+B benchmark: partial R2 of observed control with late,lag1,0.0102,,,,,
+B benchmark: partial R2 of observed control with late,prom,0.0077,,,,,
+"C mechanism (DML, A1 controls)",seg_assign,2.183371,0.014497,2.154957,2.211785,546340.0,
+"C mechanism (DML, A1 controls)",seg_pickup,0.102238,0.026895,0.049523,0.154953,546340.0,
+"C mechanism (DML, A1 controls)",seg_ride,-0.045926,0.0339,-0.112369,0.020518,546340.0,
+"C mechanism (DML, A1 controls)",final_dist_km,0.151034,0.002715,0.145712,0.156356,546340.0,
+"C mechanism (DML, A1 controls)",final_load,0.007723,0.006417,-0.004855,0.020301,546340.0,
